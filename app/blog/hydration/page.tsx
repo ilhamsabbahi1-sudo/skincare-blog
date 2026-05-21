@@ -9,7 +9,7 @@ export default function PeauSensible() {
         </h1>
 
         <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
-          Découvrez les meilleurs produits Bioderma pour hydrater, nettoyer et protéger les peaux sensibles.
+          Découvrez les meilleurs produits Bioderma pour les peaux sensibles et atopiques.
         </p>
       </section>
 
@@ -20,9 +20,9 @@ export default function PeauSensible() {
         <div className="bg-white rounded-2xl shadow-lg p-5 hover:scale-105 transition">
 
           <img
-            src="https://images.unsplash.com/photo-1625772452859-1c03d5bf1137?q=80&w=1200&auto=format&fit=crop"
-            alt="Bioderma Gel Moussant"
-            className="rounded-xl h-64 w-full object-cover"
+            src="https://m.media-amazon.com/images/I/61A0g9mKk-L._AC_SL1500_.jpg"
+            alt="Bioderma Atoderm Intensive Gel Moussant"
+            className="rounded-xl h-64 w-full object-contain bg-white"
           />
 
           <h2 className="text-xl font-bold mt-4">
@@ -35,11 +35,7 @@ export default function PeauSensible() {
             <li>✔ Respecte la peau fragile</li>
           </ul>
 
-          <p className="mt-3 text-sm text-gray-500">
-            Utilisation : matin et soir sur peau humide.
-          </p>
-
-          <button className="mt-5 bg-pink-500 hover:bg-pink-600 text-white px-4 py-3 rounded-xl w-full">
+          <button className="mt-5 bg-pink-500 text-white px-4 py-3 rounded-xl w-full">
             Voir Produit
           </button>
         </div>
@@ -48,9 +44,9 @@ export default function PeauSensible() {
         <div className="bg-white rounded-2xl shadow-lg p-5 hover:scale-105 transition">
 
           <img
-            src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?q=80&w=1200&auto=format&fit=crop"
-            alt="Bioderma Baume"
-            className="rounded-xl h-64 w-full object-cover"
+            src="https://m.media-amazon.com/images/I/71tV8m8Kk-L._AC_SL1500_.jpg"
+            alt="Bioderma Atoderm Intensive Baume"
+            className="rounded-xl h-64 w-full object-contain bg-white"
           />
 
           <h2 className="text-xl font-bold mt-4">
@@ -63,11 +59,7 @@ export default function PeauSensible() {
             <li>✔ Calme les irritations</li>
           </ul>
 
-          <p className="mt-3 text-sm text-gray-500">
-            Utilisation : matin et soir après le nettoyage.
-          </p>
-
-          <button className="mt-5 bg-pink-500 hover:bg-pink-600 text-white px-4 py-3 rounded-xl w-full">
+          <button className="mt-5 bg-pink-500 text-white px-4 py-3 rounded-xl w-full">
             Voir Produit
           </button>
         </div>
@@ -76,9 +68,9 @@ export default function PeauSensible() {
         <div className="bg-white rounded-2xl shadow-lg p-5 hover:scale-105 transition">
 
           <img
-            src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?q=80&w=1200&auto=format&fit=crop"
-            alt="Bioderma SPF"
-            className="rounded-xl h-64 w-full object-cover"
+            src="https://m.media-amazon.com/images/I/61XK0pC2DkL._AC_SL1500_.jpg"
+            alt="Bioderma Photoderm SPF 50+"
+            className="rounded-xl h-64 w-full object-contain bg-white"
           />
 
           <h2 className="text-xl font-bold mt-4">
@@ -91,11 +83,7 @@ export default function PeauSensible() {
             <li>✔ Texture légère</li>
           </ul>
 
-          <p className="mt-3 text-sm text-gray-500">
-            Utilisation : chaque matin avant exposition.
-          </p>
-
-          <button className="mt-5 bg-pink-500 hover:bg-pink-600 text-white px-4 py-3 rounded-xl w-full">
+          <button className="mt-5 bg-pink-500 text-white px-4 py-3 rounded-xl w-full">
             Voir Produit
           </button>
         </div>
