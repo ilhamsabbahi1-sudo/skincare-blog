@@ -13,58 +13,76 @@ export default function PeauSensible() {
         </p>
       </section>
 
-      {/* Content */}
-      <section className="max-w-4xl mx-auto px-6 py-12 space-y-10">
+      {/* Products */}
+      <section className="max-w-5xl mx-auto px-6 py-12 grid md:grid-cols-3 gap-6">
 
         {/* Produit 1 */}
-        <div className="bg-white rounded-2xl shadow p-6">
-          <div className="h-48 bg-gray-100 rounded-xl flex items-center justify-center text-gray-400">
-            📸 Produit nettoyant
-          </div>
+        <div className="bg-white rounded-2xl shadow p-5 hover:scale-105 transition">
+          <img
+            src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=1200&auto=format&fit=crop"
+            alt="Cleanser"
+            className="rounded-xl h-56 w-full object-cover"
+          />
 
-          <h2 className="text-2xl font-bold mt-5">
+          <h2 className="text-xl font-bold mt-4">
             Nettoyant doux peau sensible
           </h2>
 
-          <ul className="mt-3 text-gray-700 space-y-2">
+          <ul className="mt-3 text-gray-700 space-y-1 text-sm">
             <li>✔ Nettoie sans irriter</li>
-            <li>✔ Respecte la barrière cutanée</li>
+            <li>✔ Respecte la peau sensible</li>
             <li>✔ Sans parfum agressif</li>
           </ul>
+
+          <button className="mt-5 bg-pink-500 text-white px-4 py-2 rounded-xl w-full">
+            Voir produit
+          </button>
         </div>
 
         {/* Produit 2 */}
-        <div className="bg-white rounded-2xl shadow p-6">
-          <div className="h-48 bg-gray-100 rounded-xl flex items-center justify-center text-gray-400">
-            📸 Crème hydratante
-          </div>
+        <div className="bg-white rounded-2xl shadow p-5 hover:scale-105 transition">
+          <img
+            src="https://images.unsplash.com/photo-1617897903246-719242758050?q=80&w=1200&auto=format&fit=crop"
+            alt="Moisturizer"
+            className="rounded-xl h-56 w-full object-cover"
+          />
 
-          <h2 className="text-2xl font-bold mt-5">
+          <h2 className="text-xl font-bold mt-4">
             Crème hydratante apaisante
           </h2>
 
-          <ul className="mt-3 text-gray-700 space-y-2">
+          <ul className="mt-3 text-gray-700 space-y-1 text-sm">
             <li>✔ Apaise les rougeurs</li>
-            <li>✔ Hydratation longue durée</li>
-            <li>✔ Texture légère et confortable</li>
+            <li>✔ Hydratation intense</li>
+            <li>✔ Texture légère</li>
           </ul>
+
+          <button className="mt-5 bg-pink-500 text-white px-4 py-2 rounded-xl w-full">
+            Voir produit
+          </button>
         </div>
 
         {/* Produit 3 */}
-        <div className="bg-white rounded-2xl shadow p-6">
-          <div className="h-48 bg-gray-100 rounded-xl flex items-center justify-center text-gray-400">
-            📸 SPF peau sensible
-          </div>
+        <div className="bg-white rounded-2xl shadow p-5 hover:scale-105 transition">
+          <img
+            src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=1200&auto=format&fit=crop"
+            alt="Sunscreen"
+            className="rounded-xl h-56 w-full object-cover"
+          />
 
-          <h2 className="text-2xl font-bold mt-5">
-            Protection solaire SPF 50+
+          <h2 className="text-xl font-bold mt-4">
+            SPF 50+ peau sensible
           </h2>
 
-          <ul className="mt-3 text-gray-700 space-y-2">
-            <li>✔ Haute protection UVA/UVB</li>
+          <ul className="mt-3 text-gray-700 space-y-1 text-sm">
+            <li>✔ Haute protection UV</li>
             <li>✔ Convient aux peaux réactives</li>
-            <li>✔ Fini invisible</li>
+            <li>✔ Invisible sur la peau</li>
           </ul>
+
+          <button className="mt-5 bg-pink-500 text-white px-4 py-2 rounded-xl w-full">
+            Voir produit
+          </button>
         </div>
 
       </section>
