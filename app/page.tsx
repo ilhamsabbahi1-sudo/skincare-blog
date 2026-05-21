@@ -2,59 +2,81 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-pink-50 via-white to-pink-100 text-gray-800">
+    <main className="min-h-screen bg-gradient-to-b from-pink-50 to-white">
 
       {/* Navbar */}
-      <nav className="flex justify-between items-center px-10 py-6 bg-white shadow-sm">
+      <nav className="flex justify-between items-center p-6 shadow-sm bg-white">
         <h1 className="text-2xl font-bold text-pink-600">
           🌿 Skincare Blog
         </h1>
 
-        <div className="flex gap-6 font-medium">
-          <Link href="/">Home</Link>
-          <Link href="/blog">Blog</Link>
+        <div className="space-x-6">
+          <Link href="/" className="hover:text-pink-500">
+            Home
+          </Link>
+
+          <Link href="/blog" className="hover:text-pink-500">
+            Blog
+          </Link>
         </div>
       </nav>
 
-      {/* Hero */}
-      <section className="text-center py-28 px-6">
-        <h2 className="text-6xl font-extrabold leading-tight">
+      {/* Hero Section */}
+      <section className="text-center py-24 px-6">
+
+        <h2 className="text-5xl font-bold text-gray-800 leading-tight">
           Glow Naturally ✨
         </h2>
 
-        <p className="mt-5 text-lg text-gray-500 max-w-2xl mx-auto">
-          Your personal skincare guide for healthy, glowing and beautiful skin 🌸
+        <p className="mt-6 text-gray-600 text-lg max-w-2xl mx-auto">
+          Discover skincare tips, Korean beauty secrets,
+          and the best routines for healthy glowing skin.
         </p>
 
         <Link
           href="/blog"
-          className="mt-10 inline-block bg-pink-500 text-white px-8 py-3 rounded-full shadow-lg hover:bg-pink-600 transition"
+          className="inline-block mt-8 bg-pink-500 hover:bg-pink-600 text-white px-8 py-4 rounded-full text-lg transition"
         >
           Explore Articles →
         </Link>
       </section>
 
-      {/* Features */}
-      <section className="max-w-6xl mx-auto grid md:grid-cols-3 gap-6 px-6 pb-24">
+      {/* Cards */}
+      <section className="grid md:grid-cols-3 gap-8 px-10 pb-20">
 
-        <div className="bg-white p-6 rounded-2xl shadow hover:shadow-xl transition">
-          <h3 className="text-xl font-bold mb-2">💧 Hydration</h3>
-          <p className="text-gray-500">
-            Keep your skin hydrated with water and moisturizer daily.
+        <div className="bg-white rounded-3xl shadow-md p-8 hover:scale-105 transition">
+          <div className="text-5xl">💧</div>
+
+          <h3 className="text-2xl font-bold mt-4">
+            Hydration
+          </h3>
+
+          <p className="text-gray-600 mt-3">
+            Learn how to keep your skin hydrated and glowing naturally.
           </p>
         </div>
 
-        <div className="bg-white p-6 rounded-2xl shadow hover:shadow-xl transition">
-          <h3 className="text-xl font-bold mb-2">🌞 Sun Protection</h3>
-          <p className="text-gray-500">
-            Always protect your skin from UV damage using sunscreen.
+        <div className="bg-white rounded-3xl shadow-md p-8 hover:scale-105 transition">
+          <div className="text-5xl">🌞</div>
+
+          <h3 className="text-2xl font-bold mt-4">
+            Sun Protection
+          </h3>
+
+          <p className="text-gray-600 mt-3">
+            Protect your skin from UV damage with the best sunscreen habits.
           </p>
         </div>
 
-        <div className="bg-white p-6 rounded-2xl shadow hover:shadow-xl transition">
-          <h3 className="text-xl font-bold mb-2">🧴 Routine</h3>
-          <p className="text-gray-500">
-            Cleanse, tone, and moisturize for perfect skin.
+        <div className="bg-white rounded-3xl shadow-md p-8 hover:scale-105 transition">
+          <div className="text-5xl">🧴</div>
+
+          <h3 className="text-2xl font-bold mt-4">
+            Daily Routine
+          </h3>
+
+          <p className="text-gray-600 mt-3">
+            Build the perfect skincare routine step by step.
           </p>
         </div>
 
