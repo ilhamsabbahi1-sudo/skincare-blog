@@ -1,33 +1,25 @@
-import Link from "next/link";
-
 export default function Routine() {
   return (
-    <main className="min-h-screen bg-green-50 p-10">
+    <main className="max-w-3xl mx-auto p-8">
+      <h1 className="text-4xl font-bold">🧴 Daily Skincare Routine</h1>
 
-      {/* Back button */}
-      <Link href="/blog" className="text-sm text-gray-600">
-        ← Back to Blog
-      </Link>
-
-      {/* Title */}
-      <h1 className="text-4xl font-bold mt-6">🧴 Daily Routine</h1>
-
-      <p className="mt-4 text-gray-700 text-lg">
-        A good skincare routine helps your skin stay clean, healthy, and glowing every day.
+      <p className="mt-6 text-gray-600">
+        A good skincare routine helps keep your skin healthy and glowing.
       </p>
 
-      {/* Steps box */}
-      <div className="mt-8 bg-white p-6 rounded-2xl shadow">
-        <h2 className="font-bold text-lg">✨ Steps:</h2>
+      <h2 className="text-2xl font-semibold mt-8">Morning</h2>
+      <ul className="list-disc ml-6 text-gray-700 mt-2">
+        <li>Cleanser</li>
+        <li>Moisturizer</li>
+        <li>Sunscreen</li>
+      </ul>
 
-        <ol className="list-decimal pl-5 mt-3 text-gray-600 space-y-2">
-          <li>Cleanse your face</li>
-          <li>Tone your skin</li>
-          <li>Moisturize daily</li>
-          <li>Apply sunscreen in the morning</li>
-        </ol>
-      </div>
-
+      <h2 className="text-2xl font-semibold mt-6">Night</h2>
+      <ul className="list-disc ml-6 text-gray-700 mt-2">
+        <li>Cleanser</li>
+        <li>Serum</li>
+        <li>Moisturizer</li>
+      </ul>
     </main>
   );
 } 

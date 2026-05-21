@@ -1,33 +1,18 @@
-import Link from "next/link";
-
 export default function Sunscreen() {
   return (
-    <main className="min-h-screen bg-yellow-50 p-10">
+    <main className="max-w-3xl mx-auto p-8">
+      <h1 className="text-4xl font-bold">🌞 Sunscreen Guide</h1>
 
-      {/* Back button */}
-      <Link href="/blog" className="text-sm text-gray-600">
-        ← Back to Blog
-      </Link>
-
-      {/* Title */}
-      <h1 className="text-4xl font-bold mt-6">🌞 Sun Protection</h1>
-
-      <p className="mt-4 text-gray-700 text-lg">
-        Sunscreen is very important to protect your skin from UV rays, dark spots, and early aging.
+      <p className="mt-6 text-gray-600">
+        Sunscreen is the most important step in skincare. It protects your skin from UV damage and premature aging.
       </p>
 
-      {/* Box */}
-      <div className="mt-8 bg-white p-6 rounded-2xl shadow">
-        <h2 className="font-bold text-lg">💡 Tips for using sunscreen:</h2>
-
-        <ul className="list-disc pl-5 mt-3 text-gray-600 space-y-2">
-          <li>Use SPF 30 or higher</li>
-          <li>Apply 15 minutes before sun exposure</li>
-          <li>Reapply every 2–3 hours</li>
-          <li>Don’t forget face, neck, and hands</li>
-        </ul>
-      </div>
-
+      <h2 className="text-2xl font-semibold mt-8">✔️ Tips</h2>
+      <ul className="list-disc ml-6 text-gray-700 mt-2">
+        <li>Use SPF 30+ daily</li>
+        <li>Reapply every 2 hours</li>
+        <li>Don’t forget neck & hands</li>
+      </ul>
     </main>
   );
 } 
