@@ -9,79 +9,94 @@ export default function PeauSensible() {
         </h1>
 
         <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
-          Découvrez les meilleurs soins pour apaiser, hydrater et protéger les peaux sensibles.
+          Découvrez les meilleurs produits Bioderma pour hydrater, nettoyer et protéger les peaux sensibles.
         </p>
       </section>
 
       {/* Products */}
-      <section className="max-w-5xl mx-auto px-6 py-12 grid md:grid-cols-3 gap-6">
+      <section className="max-w-6xl mx-auto px-6 py-12 grid md:grid-cols-3 gap-8">
 
-        {/* Produit 1 */}
-        <div className="bg-white rounded-2xl shadow p-5 hover:scale-105 transition">
+        {/* Product 1 */}
+        <div className="bg-white rounded-2xl shadow-lg p-5 hover:scale-105 transition">
+
           <img
-            src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=1200&auto=format&fit=crop"
-            alt="Cleanser"
-            className="rounded-xl h-56 w-full object-cover"
+            src="https://images.unsplash.com/photo-1625772452859-1c03d5bf1137?q=80&w=1200&auto=format&fit=crop"
+            alt="Bioderma Gel Moussant"
+            className="rounded-xl h-64 w-full object-cover"
           />
 
           <h2 className="text-xl font-bold mt-4">
-            Nettoyant doux peau sensible
+            Bioderma Atoderm Intensive Gel Moussant
           </h2>
 
-          <ul className="mt-3 text-gray-700 space-y-1 text-sm">
-            <li>✔ Nettoie sans irriter</li>
-            <li>✔ Respecte la peau sensible</li>
-            <li>✔ Sans parfum agressif</li>
+          <ul className="mt-3 text-gray-700 text-sm space-y-2">
+            <li>✔ Nettoie sans dessécher</li>
+            <li>✔ Apaise les démangeaisons</li>
+            <li>✔ Respecte la peau fragile</li>
           </ul>
 
-          <button className="mt-5 bg-pink-500 text-white px-4 py-2 rounded-xl w-full">
-            Voir produit
+          <p className="mt-3 text-sm text-gray-500">
+            Utilisation : matin et soir sur peau humide.
+          </p>
+
+          <button className="mt-5 bg-pink-500 hover:bg-pink-600 text-white px-4 py-3 rounded-xl w-full">
+            Voir Produit
           </button>
         </div>
 
-        {/* Produit 2 */}
-        <div className="bg-white rounded-2xl shadow p-5 hover:scale-105 transition">
+        {/* Product 2 */}
+        <div className="bg-white rounded-2xl shadow-lg p-5 hover:scale-105 transition">
+
           <img
-            src="https://images.unsplash.com/photo-1617897903246-719242758050?q=80&w=1200&auto=format&fit=crop"
-            alt="Moisturizer"
-            className="rounded-xl h-56 w-full object-cover"
+            src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?q=80&w=1200&auto=format&fit=crop"
+            alt="Bioderma Baume"
+            className="rounded-xl h-64 w-full object-cover"
           />
 
           <h2 className="text-xl font-bold mt-4">
-            Crème hydratante apaisante
+            Bioderma Atoderm Intensive Baume
           </h2>
 
-          <ul className="mt-3 text-gray-700 space-y-1 text-sm">
-            <li>✔ Apaise les rougeurs</li>
-            <li>✔ Hydratation intense</li>
+          <ul className="mt-3 text-gray-700 text-sm space-y-2">
+            <li>✔ Nourrit en profondeur</li>
+            <li>✔ Répare la barrière cutanée</li>
+            <li>✔ Calme les irritations</li>
+          </ul>
+
+          <p className="mt-3 text-sm text-gray-500">
+            Utilisation : matin et soir après le nettoyage.
+          </p>
+
+          <button className="mt-5 bg-pink-500 hover:bg-pink-600 text-white px-4 py-3 rounded-xl w-full">
+            Voir Produit
+          </button>
+        </div>
+
+        {/* Product 3 */}
+        <div className="bg-white rounded-2xl shadow-lg p-5 hover:scale-105 transition">
+
+          <img
+            src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?q=80&w=1200&auto=format&fit=crop"
+            alt="Bioderma SPF"
+            className="rounded-xl h-64 w-full object-cover"
+          />
+
+          <h2 className="text-xl font-bold mt-4">
+            Bioderma Photoderm SPF 50+
+          </h2>
+
+          <ul className="mt-3 text-gray-700 text-sm space-y-2">
+            <li>✔ Haute protection UVA/UVB</li>
+            <li>✔ Convient aux peaux sensibles</li>
             <li>✔ Texture légère</li>
           </ul>
 
-          <button className="mt-5 bg-pink-500 text-white px-4 py-2 rounded-xl w-full">
-            Voir produit
-          </button>
-        </div>
+          <p className="mt-3 text-sm text-gray-500">
+            Utilisation : chaque matin avant exposition.
+          </p>
 
-        {/* Produit 3 */}
-        <div className="bg-white rounded-2xl shadow p-5 hover:scale-105 transition">
-          <img
-            src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=1200&auto=format&fit=crop"
-            alt="Sunscreen"
-            className="rounded-xl h-56 w-full object-cover"
-          />
-
-          <h2 className="text-xl font-bold mt-4">
-            SPF 50+ peau sensible
-          </h2>
-
-          <ul className="mt-3 text-gray-700 space-y-1 text-sm">
-            <li>✔ Haute protection UV</li>
-            <li>✔ Convient aux peaux réactives</li>
-            <li>✔ Invisible sur la peau</li>
-          </ul>
-
-          <button className="mt-5 bg-pink-500 text-white px-4 py-2 rounded-xl w-full">
-            Voir produit
+          <button className="mt-5 bg-pink-500 hover:bg-pink-600 text-white px-4 py-3 rounded-xl w-full">
+            Voir Produit
           </button>
         </div>
 
